@@ -1,53 +1,5 @@
 # Security & Privacy Guidelines
 
-## ⚠️ IMPORTANT: What NOT to Commit to GitHub
-
-Never commit the following to version control:
-
-### 1. API Keys & Secrets
-- ❌ `ANTHROPIC_API_KEY` - Claude API credentials
-- ❌ `SLA_API_URL` - Smart Library Assistant endpoint
-- ❌ Database passwords
-- ❌ Session tokens
-- ❌ Private certificates or keys
-
-### 2. Configuration Files
-- ❌ `.env` (actual file with real values)
-- ❌ `config/secrets.php`
-- ❌ `config/database.php` (with credentials)
-- ❌ Any file containing credentials
-
-### 3. User Data
-- ❌ Session IDs and user tokens
-- ❌ User IP addresses or location data
-- ❌ Personal information
-- ❌ Authentication tokens
-
-### 4. Generated Files
-- ❌ `/vendor/` (dependencies)
-- ❌ `/node_modules/` (dependencies)
-- ❌ `/storage/logs/` (application logs)
-- ❌ `/storage/cache/` (cache files)
-- ❌ `.DS_Store` (system files)
-
----
-
-## ✅ WHAT IS SAFE TO COMMIT
-
-### Safe to include:
-
-✅ Application code and business logic
-✅ Function/method implementations
-✅ Route definitions and controller names
-✅ Comments and documentation
-✅ Configuration structure (without secrets)
-✅ Frontend JavaScript and CSS
-✅ Test files
-✅ README and documentation
-✅ Architecture diagrams
-
----
-
 ## 🛡️ Setup .gitignore
 
 Create a `.gitignore` file in your repository root:
