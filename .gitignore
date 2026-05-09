@@ -1,0 +1,55 @@
+# ===================
+# Environment & Secrets
+# ===================
+.env
+.env.local
+.env.*.local
+.env.production
+.env.production.local
+
+# ===================
+# Configuration Files with Credentials
+# ===================
+config/secrets.php
+config/database.php
+
+# ===================
+# Dependencies
+# ===================
+vendor/
+node_modules/
+composer.lock
+package-lock.json
+
+# ===================
+# Logs & Temporary Files
+# ===================
+storage/logs/
+storage/cache/
+storage/tmp/
+*.log
+*.sqlite
+
+# ===================
+# IDE & System Files
+# ===================
+.DS_Store
+Thumbs.db
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+
+# ===================
+# Build Files
+# ===================
+dist/
+build/
+.next/
+
+# ===================
+# Testing
+# ===================
+coverage/
+.phpunit.result.cache
